@@ -492,3 +492,66 @@ th { color: var(--text-muted); font-size: 0.72rem; text-transform: uppercase; }
   .hero-kcal-big { font-size: 2.5rem; }
   .nav-tabs { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* CHATBOT INTEGRADO EN LA PWA */
+.chat-card {
+  border-color: var(--accent-2);
+}
+
+.chat-messages {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  max-height: 210px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.chat-msg {
+  padding: 8px 11px;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  max-width: 90%;
+}
+
+.chat-bot {
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  align-self: flex-start;
+}
+
+.chat-user {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: var(--accent-text);
+  font-weight: 600;
+  align-self: flex-end;
+}
+
+.chat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.chat-input-row {
+  display: flex;
+  gap: 6px;
+}
+
+.chat-input-row input {
+  flex: 1;
+  background: var(--bg-input);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-weight: 600;
+  min-height: 40px;
+}
