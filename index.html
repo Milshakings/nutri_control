@@ -138,6 +138,39 @@
         <div class="vit-grid" id="vitaminsBarsGrid"></div>
       </div>
 
+      <!-- CHATBOT RÁPIDO SIN IA (USA TU BIBLIOTECA PERSONAL) -->
+      <div class="card chat-card">
+        <div class="card-header" style="margin-bottom:8px;">
+          <h2 class="card-title">💬 Asistente Rápido de Registro (Sin IA · Tu Biblioteca)</h2>
+          <span style="font-size:0.74rem; color:var(--accent-2); font-weight:700;">Carga en 1 frase</span>
+        </div>
+
+        <div id="chatBotMessages" class="chat-messages">
+          <div class="chat-msg chat-bot">
+            Hola 👋 Escríbeme lo que comiste en una frase usando tus alimentos guardados o los datos de la etiqueta.<br>
+            Ej: <strong>Almuerzo: 200g pollo, 150g arroz</strong> o <strong>Once: Yogurt Colun 150g 11P 0.5G 15C</strong>.
+          </div>
+        </div>
+
+        <div class="chat-chips">
+          <button type="button" class="btn btn-sm chat-chip" data-prompt="Resumen">📊 Resumen de hoy</button>
+          <button type="button" class="btn btn-sm chat-chip" data-prompt="Mis alimentos">📦 Mis alimentos</button>
+          <button type="button" class="btn btn-sm chat-chip" data-prompt="Almuerzo: ">🍽️ Cargar almuerzo</button>
+          <button type="button" class="btn btn-sm chat-chip" data-prompt="Ayuda">❓ Ayuda</button>
+        </div>
+
+        <form id="chatBotForm" class="chat-input-row">
+          <input
+            type="text"
+            id="chatBotInput"
+            placeholder="Ej: Cena: 150g pollo, 60g palta..."
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </div>
+
+      <!-- FORMULARIO AGREGAR ALIMENTO -->
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">➕ Agregar Alimento (o usar Biblioteca Propia)</h2>
@@ -393,6 +426,7 @@
   <div id="toast" class="toast"></div>
 
   <script src="/app.js"></script>
+  <script src="/chatbot.js"></script>
   <script type="module" src="/firebase-sync.js"></script>
 </body>
 </html>
